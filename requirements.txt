@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+google-cloud-bigquery
+google-auth
+python-dateutil
+langdetect
+tldextract
+readability-lxml
+textstat
+playwright
